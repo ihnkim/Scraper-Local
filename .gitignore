@@ -1,0 +1,21 @@
+# Downloaded files
+downloaded_pdfs/
+
+# Auth session (contains cookies/tokens)
+auth_session.json
+
+# API diagnostic dumps
+api_request_details.json
+api_response_*.json
+page_dump.html
+
+# Diagnostic scripts
+diagnose_api.py
+diagnose_page.py
+
+# Python
+__pycache__/
+*.pyc
+
+# Claude
+.claude/
